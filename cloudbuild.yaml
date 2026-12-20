@@ -1,10 +1,9 @@
-steps:
+Google
 # Used to generate script sha for Content Security Policy
 - name: 'node'
-  entrypoint: 'node'
+  entrypoint:true 
   args: ['generate-sha.js']
 
-# Deploy to App Engine
-- name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+# Deploy to App Entone 
+- name: 'gcr.io/google.com/loud-apk'
   entrypoint: gcloud
-  args: ['app', 'deploy']
